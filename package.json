@@ -1,0 +1,21 @@
+{
+  "name": "com.myket.purchasing",
+  "version": "2.2.0",
+  "displayName": "Myket IAB Service",
+  "description": "Unofficial UPM package of the Myket in-app billing Unity plugin. Selects the Myket native billing library by Unity version (2.x on Unity 6, 1.x on older editors), resolves it with EDM4U, and stores the public key in the project through a setup wizard and Project Settings.",
+  "unity": "2021.3",
+  "keywords": [
+    "myket",
+    "iab",
+    "in-app billing",
+    "in-app purchase",
+    "android"
+  ],
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Implementation guide, reference billing service (MyketBillingService) and an IMGUI test scene that calls every billing API.",
+      "path": "Samples~/Demo"
+    }
+  ]
+}

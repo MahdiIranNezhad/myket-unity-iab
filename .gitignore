@@ -1,0 +1,8 @@
+# Unity / IDE files that must not be published with the package
+.DS_Store
+Thumbs.db
+*.swp
+.vs/
+.idea/
+*.csproj
+*.sln
