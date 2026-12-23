@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.2.1]
+
+### Fixed
+- Removing the package now deletes the generated `Assets/MyketIAB/Editor/MyketDependencies.xml`, so EDM4U no longer adds the Myket library to builds for other stores. If the package is removed while the editor is closed, delete the file by hand.
+
 ## [2.2.0]
 
 ### Added
